@@ -1,0 +1,11 @@
+## Interface: 100207
+## Title: AutoRemountPro
+## Notes: Intelligent automatic remount after gathering (Retail)
+## Author: hoody424
+## Version: 4.0.0
+## SavedVariables: AutoRemountProDB
+## X-Curse-Project-ID: 
+## X-Wago-ID: 
+## X-Website: https://github.com/hoody424/AutoRemountPro
+
+AutoRemountPro.lua
